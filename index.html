@@ -24,6 +24,9 @@
     .skip { position: fixed; left: 12px; top: -100px; background: #fff; padding: 8px 16px; z-index: 2; }
     .skip:focus { top: 12px; }
     .intro { padding: 82px 0 40px; }
+    .intro-body { display: grid; grid-template-columns: minmax(0,1fr) 190px; gap: 36px; align-items: start; }
+    .portrait { margin: 4px 0 0; justify-self: end; width: 100%; }
+    .portrait img { display: block; width: 100%; height: auto; max-height: 270px; object-fit: contain; object-position: top right; filter: grayscale(100%); }
     h1 { font-size: clamp(42px, 6vw, 62px); font-weight: 660; letter-spacing: -.055em; line-height: 1.12; margin: 0 0 10px; }
     .subtitle { font-size: 19px; font-weight: 500; margin: 0 0 24px; }
     .bio { max-width: 790px; margin: 0 0 13px; font-size: 17px; line-height: 1.72; }
@@ -61,6 +64,7 @@
     @media (max-width: 700px) {
       .wrap { width: calc(100% - 42px); }
       .intro { padding: 48px 0 28px; }
+      .intro-body { grid-template-columns: minmax(0,1fr) 145px; gap: 22px; }
       .subtitle { margin-bottom: 20px; }
       .bio { font-size: 16px; }
       nav { margin-top: 25px; }
@@ -69,6 +73,8 @@
       .pub-item h3 { font-size: 16px; }
     }
     @media (max-width: 500px) {
+      .intro-body { grid-template-columns: 1fr; gap: 20px; }
+      .portrait { width: 155px; justify-self: start; margin-top: 0; }
       .pub-item { grid-template-columns: 1fr; gap: 12px; align-items: start; }
       .pub-item figure { width: min(100%,300px); }
       .pub-item.no-figure > div { grid-column: 1; }
@@ -82,6 +88,8 @@
   <a class="skip" href="#main">Skip to content</a>
   <main id="main" class="wrap">
     <header class="intro" id="about">
+      <div class="intro-body">
+        <div class="intro-copy">
       <h1>Hamza Çoban</h1>
       <p class="subtitle">PhD student in Physics, MIT</p>
       <p class="bio">I am a Physics PhD student at MIT, working with <a href="https://web.mit.edu/soft-materials/www/people.html">Alfredo Alexander-Katz</a> on the theoretical and computational aspects of biomolecular assemblies.</p>
@@ -91,6 +99,9 @@
         <a href="https://github.com/hamzaco">GitHub</a>
         <a href="https://orcid.org/0009-0006-3182-6288">ORCID</a>
         <a href="https://www.linkedin.com/in/hamza-%C3%A7oban-35a283104/">LinkedIn</a>
+      </div>
+        </div>
+        <figure class="portrait"><img src="https://web.mit.edu/soft-materials/www/images/member/H_Coban_new.jpeg" alt="Portrait of Hamza Çoban" referrerpolicy="no-referrer"></figure>
       </div>
       <nav class="links" aria-label="Sections">
         <a href="#publications">Publications</a>
